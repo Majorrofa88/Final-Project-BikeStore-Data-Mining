@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="ERVALVERDE_SQL2025.BikeStoreDW"
+  DTS:DTSID="{ED778AB1-40AE-4E3A-9F28-D2D83DEE6702}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=ERVALVERDE\SQL2025;Initial Catalog=BikeStoreDW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-ProyectoFinal_BikeStore_ETL-{ED778AB1-40AE-4E3A-9F28-D2D83DEE6702}ERVALVERDE\SQL2025.BikeStoreDW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
